@@ -1,6 +1,6 @@
 <h1>ExpNo 7 : Implement Alpha-beta pruning of Minimax Search Algorithm for a Simple TIC-TAC-TOE game</h1> 
-<h3>Name: NITHISH KUMAR.B      </h3>
-<h3>Register Number : 212223040134          </h3>
+<h3>Name: KALAIMARAN I    </h3>
+<h3>Register Number : 212225230120          </h3>
 <H3>Aim:</H3>
 <p>
 Implement Alpha-beta pruning of Minimax Search Algorithm for a Simple TIC-TAC-TOE game
@@ -34,8 +34,8 @@ When added to a simple minimax algorithm, it gives the same output but cuts off 
 ## Program : 
 ```PYTHON
 # ExpNo 7 : Implement Alpha-beta pruning of Minimax Search Algorithm for a Simple TIC-TAC-TOE game
-# Name: R K JAYA KRISNAA
-# Register Number: 212223223002
+# Name: KALAIMARAN I
+# Register Number: 212225230120
 
 import math
 
